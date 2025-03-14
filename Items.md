@@ -11,7 +11,7 @@ List of items in Dragon Mounts 2.
 ## Cargobobs
 Cargobobs are items designed to look like small and short minecarts. They have wooden rims, and on the undersides there's leather cushioning inside.
 
-### Use
+### Usage
 These items can be placed on the ground as entities similarly to minecarts, however they do not operate on rails. This item is primarily used for transporting entities and players across long distances, usually without problems.
 
 By placing the item on the ground, you can direct your dragon to walk over the cargobobs and it will usually pick up. Each dragon can hold two carriages, holding about 3 entities in total (player, mob, mob). You can make your dragon sit to drop these carriages. Any entity except ones with the ability to fly can be put on the carriage.
