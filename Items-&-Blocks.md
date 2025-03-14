@@ -26,7 +26,7 @@ Blocks:
 ## Cargobobs
 Cargobobs are items designed to look like small and short minecarts. They have wooden rims, and on the undersides there's leather cushioning inside.
 
-Usage
+Usage:
 
 These items can be placed on the ground as entities similarly to minecarts, however they do not operate on rails. This item is primarily used for transporting entities and players across long distances, usually without problems.
 
