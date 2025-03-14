@@ -1,7 +1,7 @@
 # Home
-* [Eggs and Hatching](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Eggs-and-Hatching)
-* Taming and Raising
-* Healing and Riding
+* [Eggs & Hatching](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Eggs-and-Hatching)
+* Taming & Raising
+* Healing & Riding
 # Resource Packs
 * [Feathery Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-feathery-dragons)
   * by Kingdomall
