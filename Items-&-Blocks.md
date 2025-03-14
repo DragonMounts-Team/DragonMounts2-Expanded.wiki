@@ -1,4 +1,4 @@
-List of items in Dragon Mounts 2.
+Items:
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/carriage/carriage_oak.png) [Cargobobs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#cargobobs)
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/diamond_shears.png) [Diamond Shears](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#diamond-shears)
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/amulet/dragon_amulet.png) Dragon Amulets
@@ -17,6 +17,11 @@ List of items in Dragon Mounts 2.
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/dragon_whistle_item.png) Dragon Whistle
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/variation_orb.png) Orb of Variation
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/dragon_wand.png) Dragon Wand (Unused)
+
+Blocks:
+* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/blocks/dragon_core_break.png) Dragon Core
+* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/blocks/dragon_nest.png) Dragon Nests
+* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/blocks/aether_dragon_scale_block.png) Dragon Scale Blocks
 ***
 ## Cargobobs
 Cargobobs are items designed to look like small and short minecarts. They have wooden rims, and on the undersides there's leather cushioning inside.
