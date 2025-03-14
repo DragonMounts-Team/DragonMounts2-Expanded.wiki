@@ -3,9 +3,9 @@
 * Taming and Raising
 * Healing and Riding
 # Resource Packs
-* Feathery Dragons
+* [Feathery Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-feathery-dragons)
   * by Kingdomall
-* Nostalgic Dragons
+* [Nostalgic Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-nostalgic-dragons)
   * by Kingdomall
-* Misfits Dragons
+* [Misfits Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-misfits-dragons)
   * by Kingdomall
