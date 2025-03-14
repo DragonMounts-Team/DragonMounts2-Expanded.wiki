@@ -3,6 +3,6 @@
 * Taming and Raising
 * Healing and Riding
 # Resource Packs
-* Feathery Dragons
-* Nostalgic Dragons
-* Misfits Dragons
+* Feathery Dragons by Kingdomall
+* Nostalgic Dragons by Kingdomall
+* Misfits Dragons by Kingdomall
