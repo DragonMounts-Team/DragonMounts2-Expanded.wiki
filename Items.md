@@ -28,3 +28,6 @@ These items can be placed on the ground as entities similarly to minecarts, howe
 By placing the item on the ground, you can direct your dragon to walk over the cargobobs and it will usually pick up. Each dragon can hold two carriages, holding about 3 entities in total (player, mob, mob). You can make your dragon sit to drop these carriages. Any entity except ones with the ability to fly can be put on the carriage.
 
 You can put an entity on a carriage by pushing/leading it into the carriage and the entity will sit on it. The only way it can get off is if the carriage is broken. An entity will no longer have the privilege to move or attack once it sits on the carriage. Carriages have all vanilla wood variants.
+## Diamond Shears
+Diamond Sheers let's you obtain Dragon Scales.
+You can craft diamond shears with two diamonds replacing two iron ingots in the recipe you would normally need in regular vanilla shears. Dragons will drop 1-4 scales and the cooldown is set at around 2 minutes.
