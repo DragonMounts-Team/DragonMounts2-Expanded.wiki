@@ -1,6 +1,6 @@
 List of items in Dragon Mounts 2.
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/carriage/carriage_oak.png) [Cargobobs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#cargobobs)
-* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/diamond_shears.png) Diamond Shears
+* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/diamond_shears.png) [Diamond Shears](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#diamond-shears)
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/amulet/dragon_amulet.png) Dragon Amulets
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/dragon/diamond.png) Dragon Armors
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/essence/aether_dragon_essence.png) Dragon Essences
