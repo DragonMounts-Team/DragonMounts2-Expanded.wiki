@@ -1,4 +1,4 @@
-# Items
+List of items in Dragon Mounts 2.
 * [Cargobobs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#cargobobs)
 * Diamond Shears
 * Dragon Amulets
