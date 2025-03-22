@@ -1,30 +1,71 @@
 Creators:
-- Tomanex - Owner & Artist; Updated Item Textures
-- JDSK0ala - Owner & Beta Tester. Several Contributions
-- 2190303755 - Coder
-- Moaswies - Coder
+- Tomanex - Owner
+   - Main Artist
+- JDSK0ala - Co-Owner
+   - Beta Tester
+   - Bedrock Developer and Coder
+- 2190303755 - Developer
+   - Forge and Fabric Coder
+- Moaswies - Developer
+   - Forge and Fabric Coder
+- YuanShine - Developer
+   - Kotlin Coder
 
 Contributors:
-- HaxTheCharizard (Moderator) - Artist; Armor and Tool Textures. Attachable Models
-- Bluestenonycho64 - Updated Nest Block Texture
-- Signis Kerman - French Translations
-- Tomohiko - Japanese translations
-- Legitdragonb0y - Several Contributions
+- HaxTheCharizard - Modeller
+   - Attachable Models
+- Bluestenonycho64 - Concept Artist
+   - Nest Textures
+   - Ender Tools
+- Tomohiko - Translator
+   - Japanese translations
+- Signis Kerman - Translator
+   - French Translations
+- LegitDragonb0y - Contributor
+   - Lightning Dragon (Rare Storm Variant)
+- CrystalHeart - Contributor
+   - Shadow Dragon (Rare Ender Variant)
 
-Dragon Mounts 2 Creators:
-- BarracudaATA - Original Project; code, textures, ideas.
-- TheRPGAdventurer - Owner, Former Project Leader and Maintainer
-- Kingdomall - Artist; Updated Dragon Textures
-- Shannieann - Artist; Nether, Terra and Zombie Dragon Textures. Sword and Essence Textures
-- Ukan - Artist; Sunlight and Moonlight Dragon Textures
-- Moon/Moonie - PR Developer and Concept Artist
-- Kay9 - (Ex)-Coder
+Original Creators:
+- BarracudaATA - Original Project
+   - Code
+   - Textures
+   - Ideas
+- TheRPGAdventurer - Former Owner
+   - (Ex)-Coder
+   - (Ex)-Maintainer
+- Kingdomall - Main Artist
+   - Updated Dragon textures
+- Shannieann - Artist
+   - Nether Dragon textures
+   - Terra Dragon textures
+   - Zombie Dragon textures
+   - Sword textures
+   - Essence Textures
+- Ukan - Artist
+   - Sunlight Dragon textures
+   - Moonlight Dragon textures
+- Moon/Moonie - PR Developer
+   - Concept Artist
+- Kay9 - Former Coder
+   - (Ex)-Coder
+   - (Ex)-Maintainer
 
 Original Contributers:
-- AlexModGuy (I&F Owner) - Ice and Fire code
-- FlaemWing - Artist; Nest Block, Tools and Dragon Armor item Textures
-- cesar_zorak - Artist; Dragon Armor model and Breed textures. Several Contributions
-- Majty/GuineaOwl - Artist; Amulet Item Textures
-- Unakitononeko - Artist; Updated Forest Dragon Textures
-- Crafty - Artist; Updated Ice Dragon Textures
-- TheGreyGhost - DM1 Developer; Prototype Dragon Breath
+- AlexModGuy - I&F Owner)
+   - Ice and Fire code
+- FlaemWing - Artist
+   - Nest Block textures
+   - Tools textures
+   - Dragon Armor item textures
+- cesar_zorak - Artist
+   - Dragon Armor model textures
+   - Breed textures
+- Majty/GuineaOwl - Artist
+   - Amulet Item textures
+- Unakitononeko - Artist
+   - Updated Forest Dragon textures
+- Arsian/Crafty411 - Artist
+   - Updated Ice Dragon textures
+- TheGreyGhost - DM1 Developer
+   - Prototype Dragon Breath
