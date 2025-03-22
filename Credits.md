@@ -8,6 +8,7 @@ Creators:
    * Forge & Fabric Coder
 * [Moaswies](https://www.curseforge.com/members/moaswies/projects) - Developer
    * Forge & Fabric Coder
+   * Dark Dragon textures
 * [YuanShine](https://github.com/DreamedWorker) - Developer
    * Fabric (Kotlin) Coder
 
