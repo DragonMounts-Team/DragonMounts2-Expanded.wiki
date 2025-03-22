@@ -65,5 +65,5 @@ Original Contributers:
    * Updated Forest Dragon textures
 * [Arsian/Crafty411](https://www.curseforge.com/members/arsian/projects) - Artist
    * Updated Ice Dragon textures
-* TheGreyGhost - DM1 Developer
+* [TheGreyGhost](https://github.com/TheGreyGhost) - DM1 Developer
    * Prototype Dragon Breath
