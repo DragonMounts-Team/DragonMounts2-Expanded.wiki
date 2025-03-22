@@ -1,15 +1,15 @@
 Creators:
 - Tomanex - Owner
    - Main Artist
-- JDSK0ala - Co-Owner
+- JDSK0ala - Co-Owner & Developer
    - Beta Tester
-   - Bedrock Developer and Coder
+   - Bedrock Coder
 - 2190303755 - Developer
-   - Forge and Fabric Coder
+   - Forge & Fabric Coder
 - Moaswies - Developer
-   - Forge and Fabric Coder
+   - Forge & Fabric Coder
 - YuanShine - Developer
-   - Kotlin Coder
+   - Fabric (Kotlin) Coder
 
 Contributors:
 - HaxTheCharizard - Modeller
