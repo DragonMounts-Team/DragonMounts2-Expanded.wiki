@@ -46,8 +46,7 @@ Original Creators:
 * Moon/Moonie - PR Developer
    * Concept Artist
 * [Kay9](https://www.curseforge.com/members/kay9unit/projects) - Former Coder
-   * (Ex)-Coder
-   * (Ex)-Maintainer
+   * (Ex)-Coder & (Ex)-Maintainer
 
 Original Contributers:
 * [AlexModGuy](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) - I&F Owner
