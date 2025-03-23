@@ -14,6 +14,7 @@ Items:
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_chestplate.png) Dragon Chestplates
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_leggings.png) Dragon Leggings
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_boots.png) Dragon Boots
+   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/wiki/aether_dragon_scale_shield.png) Dragon Shields
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/wiki/dragon_whistle.png) Dragon Whistle
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/variation_orb.png) Orb of Variation
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/dragon_wand.png) Dragon Wand (Unused)
