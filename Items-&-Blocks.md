@@ -1,9 +1,9 @@
 Items:
-* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/carriage/carriage_oak.png) [Cargobobs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#cargobobs)
-* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/wiki/dragon_whistle.png) Dragon Whistle
+* [![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/carriage/carriage_oak.png) Cargobobs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#cargobobs)
+* ![](res/dragon_whistle.png) Dragon Whistle
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/amulet/dragon_amulet.png) Dragon Amulets
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/dragon/diamond.png) Dragon Armors
-* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/diamond_shears.png) [Diamond Shears](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#diamond-shears)
+* [![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/diamond_shears.png) Diamond Shears](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Items#diamond-shears)
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/scales/aether_dragon_scales.png) Dragon Scales
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/sword/aether_dragon_sword.png) Dragon Swords
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/pickaxe/aether_dragon_pickaxe.png) Dragon Pickaxes
@@ -14,10 +14,10 @@ Items:
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_chestplate.png) Dragon Chestplates
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_leggings.png) Dragon Leggings
   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/armor/aether/aether_dragon_scale_boots.png) Dragon Boots
-   * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/wiki/aether_dragon_scale_shield.png) Dragon Shields
+   * ![](res/aether_dragon_scale_shield.png) Dragon Shields
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/essence/aether_dragon_essence.png) Dragon Essences
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/variation_orb.png) Orb of Variation
-* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/dragon_wand.png) Dragon Wand (Unused)
+* ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/items/dragon_wand.png) Dragon Wand (WIP)
 
 Blocks:
 * ![](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/blob/dev/src/main/resources/assets/dragonmounts/textures/blocks/dragon_core_break.png) Dragon Core
