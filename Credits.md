@@ -67,3 +67,9 @@ Original Contributers:
    * Updated Ice Dragon textures
 * [TheGreyGhost](https://github.com/TheGreyGhost) - DM1 Developer
    * Prototype Dragon Breath
+
+Others:
+* [GTNewHorizons](https://github.com/GTNewHorizons/RetroFuturaGradle)
+   * Development Toolchains named [RetroFuturaGradle](https://github.com/GTNewHorizons/RetroFuturaGradle)
+* [CleanroomMC](https://github.com/CleanroomMC)
+   * Development [Template](https://github.com/CleanroomMC/TemplateDevEnv)
