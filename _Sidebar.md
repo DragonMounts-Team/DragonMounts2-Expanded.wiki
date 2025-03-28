@@ -4,9 +4,6 @@
 * [Healing & Riding](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Healing-&-Riding)
 * [Credits](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Credits)
 # Resource Packs
-* [Feathery Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-feathery-dragons)
-  * by Kingdomall
-* [Nostalgic Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-nostalgic-dragons)
-  * by Kingdomall
-* [Misfits Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-misfits-dragons)
-  * by Kingdomall
+* [Feathery Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-feathery-dragons) - by Kingdomall
+* [Nostalgic Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-nostalgic-dragons) - by Kingdomall
+* [Misfits Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-misfits-dragons) - by Kingdomall
