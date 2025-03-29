@@ -1,4 +1,4 @@
-Creators:
+Creators/Team:
 * [Tomanex](https://www.curseforge.com/members/tomanex/projects) - Owner & Main Artist
    * Updated majority of the textures
 * [JDSK0ala](https://www.curseforge.com/members/jdsk0ala/projects) - Co-Owner & Developer
