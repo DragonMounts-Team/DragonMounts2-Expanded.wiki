@@ -27,7 +27,7 @@ Contributors:
 * CrystalHeart - Contributor
    * Shadow Dragon (Rare Ender Variant)
 
-Original Development Team:
+Old Development Team:
 * [BarracudaATA](https://www.minecraftforum.net/members/BarracudaATA) - Original Project
    * Code, Textures and Ideas
 * [TheRPGAdventurer](https://www.minecraftforum.net/members/TheRPGAdventurer) - Former Owner
@@ -49,7 +49,7 @@ Original Development Team:
 * [Kay9](https://www.curseforge.com/members/kay9unit/projects) - Former Coder
    * (Ex)-Coder & (Ex)-Maintainer
 
-Original Contributors:
+Old Contributors:
 * [AlexModGuy](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) - I&F Owner
    * Originally used Ice and Fire code
 * FlaemWing - Artist
