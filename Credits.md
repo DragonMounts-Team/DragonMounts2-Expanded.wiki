@@ -1,6 +1,6 @@
 Creators:
 * [Tomanex](https://www.curseforge.com/members/tomanex/projects) - Owner & Main Artist
-   * Updated majority of textures
+   * Updated majority of the textures
 * [JDSK0ala](https://www.curseforge.com/members/jdsk0ala/projects) - Co-Owner & Developer
    * Beta Tester
    * Bedrock Coder
@@ -16,12 +16,12 @@ Contributors:
 * [HaxTheCharizard](https://www.curseforge.com/members/haxthecharizard/projects) - Modeller
    * Attachable Models
 * Bluestenonycho64 - Concept Artist
-   * Nest Textures
-   * Ender Tools
+   * Nest textures
+   * Ender tool textures
 * Tomohiko - Translator
    * Japanese translations
 * Signis Kerman - Translator
-   * French Translations
+   * French translations
 * [Legitdragonb0y](https://mcpedl.com/user/legitdragonb0y/) - Contributor
    * Lightning Dragon (Rare Storm Variant)
 * CrystalHeart - Contributor
@@ -51,22 +51,22 @@ Original Creators:
 
 Original Contributers:
 * [AlexModGuy](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) - I&F Owner
-   * Ice and Fire code
+   * Originally used Ice and Fire code
 * FlaemWing - Artist
-   * Nest Block textures
-   * Tools textures
+   * Nest block textures
+   * Tool textures
    * Dragon Armor item textures
 * [cesar_zorak](https://www.curseforge.com/members/cesar_zorak/projects?page=1&pageSize=20&sortBy=ReleaseDate&sortOrder=Desc) - Artist
    * Dragon Armor model textures
    * Breed textures
 * Majty/GuineaOwl - Artist
-   * Amulet Item textures
+   * Amulet item textures
 * Unakitononeko - Artist
    * Updated Forest Dragon textures
 * [Arsian/Crafty411](https://www.curseforge.com/members/arsian/projects) - Artist
    * Updated Ice Dragon textures
 * [TheGreyGhost](https://github.com/TheGreyGhost) - DM1 Developer
-   * Prototype Dragon Breath
+   * Prototype Dragon Breaths
 
 Others:
 * [GTNewHorizons](https://github.com/GTNewHorizons/RetroFuturaGradle)
