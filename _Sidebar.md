@@ -8,4 +8,4 @@
 * [Nostalgic Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-nostalgic-dragons) - by Kingdomall
 * [Misfits Dragons](https://www.curseforge.com/minecraft/texture-packs/dragon-mounts-2-misfits-dragons) - by Kingdomall
 # Other Documentation
-* Unofficial Alternatives - Mods similar to Dragon Mounts on various Minecraft platforms.
+* [Unofficial Alternatives](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Unofficial-Alternatives) - Mods similar to Dragon Mounts on various Minecraft platforms.
