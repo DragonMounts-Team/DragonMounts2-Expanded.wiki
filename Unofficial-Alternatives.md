@@ -1,6 +1,6 @@
 Mods similar to Dragon Mounts on various Minecraft platforms.
 
-| Mod Name | Author | Links | Platform | Status | Supports |
+| Mod Name | Authors | Links | Platform | Status | Supports |
 | --- | --- | --- | --- | --- | --- |
 | Wyrmroost | Shanniann, Ukan, Kingdomall | Curseforge, Modrinth | Forge | Fully Released | 1.16.5 |
 | Dragon Mounts: Legacy | Kay9Unit, Kingdomall | Curseforge, Modrinth | Forge, Fabric | Fully Released | 1.16.5, 1.18.2, 1.19.2, 1.20 |
