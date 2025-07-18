@@ -9,12 +9,12 @@ Java 1.12.2 Development Team 2024-Preasent:
    * Coder and Dark Dragon textures
 
 Java 1.12.2 Contributors 2024-Preasent:
-* Bluestenonycho64 - Concept Artist
+* [Bluestenonycho64](https://www.curseforge.com/members/_bluestenonycho64_/projects) - Concept Artist
    * Nest Block textures
    * Ender tool textures
 * Tomohiko - Translator
    * Japanese translations
-* Signis Kerman - Translator
+* [Signis Kerman](https://www.curseforge.com/members/signis_kermanetfurinova/projects) - Translator
    * French translations
 * Enderheart/CrystalHeart/Emberheart - Contributor
    * Shadow Dragon (Rare Ender Variant)
