@@ -1,4 +1,4 @@
-## Development Team - (2024-Present)
+## Development Team (2024-Present)
 Dragon Mounts 2 - since v2.0.0
 * [Tomanex](https://www.curseforge.com/members/tomanex/projects) - Owner & Artist
    * Updated item textures
@@ -16,7 +16,7 @@ Dragon Mounts 2 - since v2.0.0
    * Updated Dragon textures & models
 * [BarracudaATA](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1439594-dragon-mounts-r46-wip) - Original author; code, textures, ideas
 
-## Contributors - (2024-Present)
+## Contributors (2024-Present)
 Dragon Mounts 2 - since v2.0.0
 * [Bluestenonycho64](https://www.curseforge.com/members/_bluestenonycho64_/projects) - Concept Artist
    * Nest block textures
@@ -32,7 +32,7 @@ Honorable Mentions
 * NightScale5755 - Old Suggestions & Ideas
 * EeveeDragon25 (MiahDragon) - Old Suggestions & Ideas
 
-## Legacy Development Team - (2018-2019)
+## Legacy Development Team (2018-2019)
 Dragon Mounts 2 - v1.6.3 and below
 * [TheRPGAdventurer](https://www.minecraftforum.net/members/TheRPGAdventurer) - Former Dragon Mounts 2 Author
    * (Ex)-Coder & (Ex)-Maintainer
@@ -56,7 +56,7 @@ Dragon Mounts 2 - v1.6.3 and below
    * (Ex)-Coder & (Ex)-Maintainer
 * [BarracudaATA](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1439594-dragon-mounts-r46-wip) - Original author; code, textures, ideas
 
-## Legacy Contributors - (2018-2019)
+## Legacy Contributors (2018-2019)
 Dragon Mounts 2 - v1.6.3 and below
 * [AlexModGuy](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) - I&F Owner
    * DM2 Originally used Ice and Fire code in versions 1.6.3 and before
