@@ -5,4 +5,4 @@
 * [Credits](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Credits)
 ## Other Documentation
 * [Texture Packs](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Texture-Packs)
-* [Unofficial Alternatives](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Unofficial-Alternatives) - Mods similar to Dragon Mounts on various Minecraft platforms.
+* [Unofficial Alternatives](https://github.com/DragonMounts-Team/DragonMounts2-Expanded/wiki/Unofficial-Alternatives) - Mods similar and inspired from Dragon Mounts.
