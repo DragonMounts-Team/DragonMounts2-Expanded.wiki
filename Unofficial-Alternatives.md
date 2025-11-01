@@ -1,6 +1,6 @@
 Mods similar to Dragon Mounts on various Minecraft platforms.
 
-For Bedrock Edition mods, see here.
+> [For Bedrock Edition mods, see here.](https://github.com/DragonMounts-Team/DragonMounts2-Bedrock/wiki/Unofficial-Alternatives)
 
 | Mod Name | Authors | Links | Platforms | Status | Supports |
 | --- | --- | --- | --- | --- | --- |
